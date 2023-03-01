@@ -31,15 +31,15 @@ Here's a quick explanation of what everything does:
 | entrypoint     | The name of the main app file in the app's directory                    |
 
 ## Version Info
-The current latest KWebBrew version number (for minVersion) is: 2
-For historic reference, previous version numbers were:
+The current latest KWebBrew version number (for minVersion) is: 2<br/>
+For historic reference, previous minimum version numbers were:<br/>
 | Version Number | KWebBrew Version |
 |----------------|------------------|
 | 1              | v1.0.0           |
 | 2              | v1.1.0           |
 
-The current latest manifest version number (for manifestVersion) is: 2
-For historic reference, previous version numbers were:
+The current latest manifest version number (for manifestVersion) is: 2<br/>
+For historic reference, previous manifest version numbers were:<br/>
 | Version Number | KWebBrew Version |
 |----------------|------------------|
 | 1              | v1.0.0           |
