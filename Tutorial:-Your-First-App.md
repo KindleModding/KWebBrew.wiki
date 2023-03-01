@@ -1,7 +1,7 @@
 ### Creating the folder
-Creating an app is simple, first create a new folder in the `apps` folder called `com.tutorial.firstapp`
-
-Now, in that folder, create the following files:
+Creating an app is simple, first create a new folder in the `apps` folder called `com.tutorial.firstapp`<br/>
+<br/>
+Now, in that folder, create the following files:<br/>
 ~~~
 com.tutorial.firstapp
     icon.png
@@ -10,8 +10,8 @@ com.tutorial.firstapp
     main.js
     manifest.json
 ~~~
-
-Note: icon.png must be a valid image, feel free to download any image from the internet and save it with that name
+<br/>
+Note: icon.png must be a valid image, feel free to download any image from the internet and save it with that name<br/>
 
 ### Creating the app's manifest file
 Now, in `manifest.json`, add the following:
@@ -29,10 +29,10 @@ Now, in `manifest.json`, add the following:
   "entrypoint": "index.html"
 }
 ~~~
-more information about the manifest format is available [here](https://github.com/Bluebotlaboratories/KWebBrew/wiki/The-Manifest-File)
+more information about the manifest format is available [here](https://github.com/Bluebotlaboratories/KWebBrew/wiki/The-Manifest-File)<br/>
 
 ### Creating the index.html file
-Now in index.html, add the following:
+Now in index.html, add the following:<br/>
 ~~~html
 <!DOCTYPE HTML>
 <html>
@@ -54,7 +54,7 @@ Now in index.html, add the following:
 </html>
 ~~~
 
-This file stores the html source code of the app, you _can_ include the Javascript in this file, however, it is recommended that you put the Javascript in a seperate file for better clarity
+This file stores the html source code of the app, you _can_ include the Javascript in this file, however, it is recommended that you put the Javascript in a seperate file for better clarity<br/>
 
 ### Coding the Javascript logic
 Now in the `main.js` file, add the following:
@@ -73,7 +73,7 @@ button {
   border-radius: 15px;
 }
 ~~~
-This CSS will simply give the button rounded corners
+This CSS will simply give the button rounded corners<br/>
 
 ### Testing it out
 Now you should be able to open KWebBrew on your Kindle, and launch your new tutorial app:
