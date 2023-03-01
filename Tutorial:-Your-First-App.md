@@ -19,6 +19,7 @@ Now, in `manifest.json`, add the following:
 {
   "minVersion": 1,
   "manifestVersion": 2,
+  "waf": false,
   "id": "com.tutorial.firstapp",
   "name": "My First App!",
   "author": "tutorial",
