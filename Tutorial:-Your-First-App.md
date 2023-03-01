@@ -18,7 +18,7 @@ Now, in `manifest.json`, add the following:
 ~~~json
 {
   "minVersion": 1,
-  "version": 1,
+  "manifestVersion": 2,
   "id": "com.tutorial.firstapp",
   "name": "My First App!",
   "author": "tutorial",
