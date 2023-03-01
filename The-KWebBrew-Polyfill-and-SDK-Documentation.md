@@ -5,7 +5,9 @@ However, by nature, some things cannot by added by a polyfill, namely:<br/>
 - [Default Parameters](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Functions/Default_parameters)<br/>
 <br/>
 To use the polyfill you only need to include the file in your html entrypoint (usually `index.html`) and then just use the functions as you would normally.<br/>
-For more information on what functions are included, see [this](https://github.com/Bluebotlaboratories/KWebBrew/blob/main/downloadPolyfill.ps1)<br/>
+For more information on what functions are included, see:<br/>
+
+[this file](https://github.com/Bluebotlaboratories/KWebBrew/blob/main/downloadPolyfill.ps1)
 
 ## The SDK
 Currently, the SDK is a work-in-progress but so far includes the following functions:<br/>
