@@ -17,7 +17,7 @@ Currently, the SDK is a work-in-progress but so far includes the following funct
 fetchFile(url, timeout=2000, fixKindleFormatting=true)
 ~~~
 Fetches the contents of a file given a URL parameter, this is usually used to get the contents of local files, returns a promise with the result being the contents of the location as a string<br/>
-#### Parameters:
+#### Parameters
 | Paremeter           | Description                                                                                          |
 |---------------------|------------------------------------------------------------------------------------------------------|
 | url                 | The url of the file, this function is most commonly used with file:// urls                           |
