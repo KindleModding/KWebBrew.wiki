@@ -1,4 +1,4 @@
-Any webapp (compatible with Safari 5 or using the polyfill) can be converted into a KWebBrew app, it just needs an icon and a manifest file!
+Any webapp (compatible with Safari 5 or using the polyfill) can be converted into a KWebBrew app, it just needs an icon and a manifest file!<br/>
 
 Each app is stored as a folder in the apps folder located in `/mnt/us/apps/` (or in the root of the directory you see when connecting the Kindle to your computer)<br/>
 <br/>
