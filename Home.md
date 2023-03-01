@@ -1,3 +1,5 @@
 Welcome to the KWebBrew wiki!
 
-This is a work-in-progress
+## Quick Links:
+- [Tutorial](https://github.com/Bluebotlaboratories/KWebBrew/wiki/Tutorial:-Your-First-App)
+- [Manifest File Format](https://github.com/Bluebotlaboratories/KWebBrew/wiki/The-Manifest-File)
