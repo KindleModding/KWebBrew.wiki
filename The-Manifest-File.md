@@ -33,17 +33,17 @@ Here's a quick explanation of what everything does:
 ## Version Info
 The current latest KWebBrew version number (for minVersion) is: 2
 For historic reference, previous version numbers were:
-| Version Number | Version |
-|----------------|---------|
-| 1              | v1.0.0  |
-| 2              | v1.1.0  |
+| Version Number | KWebBrew Version |
+|----------------|------------------|
+| 1              | v1.0.0           |
+| 2              | v1.1.0           |
 
 The current latest manifest version number (for manifestVersion) is: 2
 For historic reference, previous version numbers were:
-| Version Number | Version |
-|----------------|---------|
-| 1              | v1.0.0  |
-| 2              | v1.1.0  |
+| Version Number | KWebBrew Version |
+|----------------|------------------|
+| 1              | v1.0.0           |
+| 2              | v1.1.0           |
 
 ## Manifest changelog
 ### 2
