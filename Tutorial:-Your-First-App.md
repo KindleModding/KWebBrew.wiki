@@ -11,7 +11,7 @@ com.tutorial.firstapp
     manifest.json
 ~~~
 <br/>
-Note: icon.png must be a valid image, feel free to download any image from the internet and save it with that name<br/>
+Note: icon.png must be a valid image, it can be any image but it is recommended to use a square `512x512` PNG image<br/>
 
 ### Creating the app's manifest file
 Now, in `manifest.json`, add the following:
