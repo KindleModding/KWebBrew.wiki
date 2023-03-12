@@ -1,3 +1,5 @@
+As of v1.2.0 KWebBrew supports themes!
+
 Themes work almost exactly the same as apps, if you haven't, it is recommended you read the tutorial on making a KWebBrew app
 
 Theme's differ in the sense that:
