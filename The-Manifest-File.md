@@ -24,7 +24,7 @@ Here's a quick explanation of what everything does:
 | manifestVerion | The version of the manifest                                                                                                          |
 | appVersion     | The version string of the app, it can be anything but it is recommended that you stick to the [semver](https://semver.org/) standard |
 | waf            | RESERVED FOR FUTURE USE - Setting to true will cause the app to not run                                                              |
-| id             | The app's identifier (MUST BE LOWERCASE and in that format)                                                                          |
+| id             | The app's identifier (MUST MATCH FOLDERNAME, BE LOWERCASE and in that format)                                                        |
 | name           | The display name of the app                                                                                                          |
 | author         | The author of the app                                                                                                                |
 | description    | A short description of the app                                                                                                       |
